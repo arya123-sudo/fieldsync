@@ -13,7 +13,7 @@ jobs:
       - name: Setup Flutter SDK
         uses: subosito/flutter-action@v2
       - name: Activate serverpod command
-        run: dart pub global activate serverpod_cli
+        run: dart pub global activate serverpod_cli 4.0.4
       - uses: serverpod/serverpod_cloud_deploy@v1
         with:
           token: ${{ secrets.SERVERPOD_CLOUD_TOKEN }}
